@@ -6,7 +6,7 @@ html, body {
 html {
     display: table;
     margin: auto;
-    background-image:url(https://dumbaablog.neocities.org/background.png);
+    background-image:url(background.png);
 }
 
 body {
@@ -93,4 +93,5 @@ cursor: url('https://dumbaablog.neocities.org/starcur.png'),auto;
   width: 130px;
   height: 100px;
   overflow: auto;
+
 }
